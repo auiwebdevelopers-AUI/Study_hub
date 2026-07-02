@@ -1,0 +1,6 @@
+{
+  "name": "StudyHub",
+  "description": "Modern educational platform with Student, Teacher & Admin dashboards, course catalog, interactive quizzes, video lessons, and AI study chatbot assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
